@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F0F0"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="8dp"
+    tools:ignore="HardcodedText,NestedWeights,SmallSp,UnusedNamespace">
+
+    <!-- 1. Display -->
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginBottom="16dp"
+        android:background="#222222"
+        android:gravity="end|center_vertical"
+        android:padding="16dp"
+        android:text="0"
+        android:textColor="#A5D6A7"
+        android:textSize="60sp" />
+
+    <!-- 2. Sliders Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:baselineAligned="false"
+        android:gravity="bottom"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1.7"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="SHARP EL-1801V"
+                android:textColor="#000000"
+                android:textSize="9sp"
+                android:textStyle="bold" />
+
+            <Button
+                style="@style/CalcBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginTop="5dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:text="CHANGE"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="2"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/CalcHeader"
+                android:text="F 6 3 2 1 0 A" />
+
+            <SeekBar
+                style="@style/CalcSlider"
+                android:max="6"
+                android:progress="6" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/CalcHeader"
+                android:text="GT • SET" />
+
+            <SeekBar
+                style="@style/CalcSlider"
+                android:max="1"
+                android:progress="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1.2"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/CalcHeader"
+                android:text="↑ 5/4 ↓" />
+
+            <SeekBar
+                style="@style/CalcSlider"
+                android:max="2"
+                android:progress="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/CalcHeader"
+                android:text="OFF P P•IC ON" />
+
+            <SeekBar
+                style="@style/CalcSlider"
+                android:max="3"
+                android:progress="3" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 3. Top Action Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <Button
+            style="@style/CalcBtn.Top"
+            android:text="→"
+            android:textSize="11sp" />
+
+        <View
+            android:layout_width="20dp"
+            android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="COST"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="SELL"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="MGN"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="20dp"
+            android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="+/-"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="AVG"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="GT"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="20dp"
+            android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="TAX+"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <Button
+                style="@style/CalcBtn.Top"
+                android:text="TAX-"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 4. Main Keypad Wrapper - Now exactly 420dp high to stay square -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="420dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <!-- LEFT BLOCK -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3.5"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="3"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <!-- Operators Column -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_width="match_parent"
+                        android:text="÷"
+                        android:textSize="22sp" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_width="match_parent"
+                        android:text="="
+                        android:textSize="22sp" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_width="match_parent"
+                        android:text="×"
+                        android:textSize="22sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="16dp"
+                    android:layout_height="match_parent" />
+
+                <!-- Numpad Grid -->
+                <GridLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="3"
+                    android:columnCount="3"
+                    android:rowCount="3">
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="7"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="8"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="9"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="4"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="5"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="6"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="1"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="2"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        style="@style/CalcBtn.Main"
+                        android:layout_columnWeight="1"
+                        android:layout_gravity="fill"
+                        android:layout_rowWeight="1"
+                        android:text="3"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                </GridLayout>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="16dp" />
+
+            <!-- Bottom Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_height="match_parent"
+                    android:text="C/CE"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="8dp"
+                    android:layout_height="match_parent"
+                    android:text="0"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_height="match_parent"
+                    android:text="00"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="8dp"
+                    android:layout_height="match_parent"
+                    android:text="."
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="20dp"
+            android:layout_height="match_parent" />
+
+        <!-- MIDDLE BLOCK -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <Button
+                style="@style/CalcBtn.Main"
+                android:layout_width="match_parent"
+                android:text="-"
+                android:textSize="32sp" />
+
+            <Button
+                style="@style/CalcBtn.Main"
+                android:layout_width="match_parent"
+                android:layout_weight="3"
+                android:text="+"
+                android:textSize="32sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="20dp"
+            android:layout_height="match_parent" />
+
+        <!-- RIGHT WRAPPER -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- RIGHT INNER -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:text="%"
+                    android:textSize="18sp" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:text="#/◇"
+                    android:textSize="16sp" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:layout_weight="2"
+                    android:text="*"
+                    android:textSize="28sp" />
+            </LinearLayout>
+
+            <!-- RIGHT OUTER -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:text="*M"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:text="◇M"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:text="M-"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    style="@style/CalcBtn.Main"
+                    android:layout_width="match_parent"
+                    android:text="M+"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
