@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WebSocketsDemo</string>
+    <string name="market_status">MARKET STATUS</string>
+    <string name="ws_status_connecting">Connecting...</string>
+    <string name="watchlist_title">Watchlist</string>
+</resources>
